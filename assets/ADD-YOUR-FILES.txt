@@ -1,0 +1,12 @@
+Put the real files in this folder using these exact names:
+
+profile-photo.webp       Your preferred professional portrait
+resume.pdf              Your latest resume; review public contact details before uploading
+foodkart-1.webp          Main project screenshot
+foodkart-2.jpg          Optional additional screenshot
+foodkart-3.jpg          Optional additional screenshot
+sql-certificate.pdf     Optional SQL certificate
+iot-certificate.pdf     Optional IoT certificate
+
+Your actual portrait and résumé are already included; no invented credential links have been added.
+After adding the files, update portfolio-config.js as described in README.md.
